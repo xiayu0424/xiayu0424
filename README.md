@@ -9,7 +9,7 @@
 <h3>Languages</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cc%2Ccpp&theme=dark" />
   <img src="https://skillicons.dev/icons?i=python,c,cpp&theme=light" alt="Python, C, C++" />
 </picture>
 
